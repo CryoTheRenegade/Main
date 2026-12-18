@@ -1,16 +1,16 @@
 {
-    "version": "0.47.0",
+    "version": "0.53.0",
     "description": "Helm-like configuration values loader with support for various sources",
     "homepage": "https://github.com/variantdev/vals",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/variantdev/vals/releases/download/v0.47.0/vals_0.47.0_windows_amd64.tar.gz",
-            "hash": "bdb7e5e08d73637ccb57083f42961b4385e4a3270891f812dc53f8d1807847c8"
+            "url": "https://github.com/variantdev/vals/releases/download/v0.53.0/vals_0.53.0_windows_amd64.tar.gz",
+            "hash": "9e2db47772e44ae0c4027b85932a7498c719afd2e9e35bd0541e4304f2a71015"
         },
         "32bit": {
-            "url": "https://github.com/variantdev/vals/releases/download/v0.47.0/vals_0.47.0_windows_386.tar.gz",
-            "hash": "4ac245cb6dcc136b910952573a6380ebeeedf575b8648934868ddae2ec55fc8c"
+            "url": "https://github.com/variantdev/vals/releases/download/v0.53.0/vals_0.53.0_windows_386.tar.gz",
+            "hash": "e954ce3e931a746a3cc4057bca754987415aac84946643a5301f7d524ca1c235"
         }
     },
     "bin": "vals.exe",
